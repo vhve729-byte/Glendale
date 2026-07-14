@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Médico - Glendale</title>
+    <style>
+        body { 
+            font-family: 'Courier New', Courier, monospace; 
+            background: #0b0914; /* Fondo oscuro con toque morado */
+            color: #ff007f; /* Texto principal Rosado Neón */
+            padding: 15px; 
+            margin: 0;
+        }
+        h2 { 
+            text-align: center; 
+            color: #ffffff; 
+            font-size: 18px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-bottom: 2px solid #bd00ff; /* Línea Morada Neón */
+            padding-bottom: 10px;
+            text-shadow: 0 0 10px #bd00ff;
+        }
+        .macro-card { 
+            background: #131124; /* Tarjeta oscura morada */
+            border: 1px solid #3c1e70; /* Borde morado sutil */
+            border-radius: 8px; 
+            padding: 12px; 
+            margin-bottom: 10px; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center;
+            box-shadow: 0 4px 8px rgba(189, 0, 255, 0.1);
+        }
+        .macro-text { 
+            font-size: 14px; 
+            font-weight: bold;
+            line-height: 1.4;
+            color: #e0d5f5; /* Texto de la macro en blanco/morado claro */
+            white-space: pre-wrap;
+            word-break: break-word;
+            padding-right: 10px;
+            flex-grow: 1;
+        }
+        .btn-copiar { 
+            background: #25123e; 
+            color: #ff007f; 
+            border: 1px solid #ff007f; 
+            padding: 8px 14px; 
+            border-radius: 6px; 
+            font-size: 13px; 
+            font-weight: bold; 
+            cursor: pointer;
+            transition: all 0.2s ease;
+            flex-shrink: 0;
+            box-shadow: 0 0 5px rgba(255, 0, 127, 0.2);
+        }
+        .btn-copiar:active { 
+            background: #ff007f; 
+            color: #000000; 
+            border-color: #ff007f;
+            box-shadow: 0 0 12px #ff007f;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>FACCIÓN MÉDICA GLENDALE 🩺</h2>
+
+    <!-- MACRO 1 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m1">/do TAZER TAZER TAZER PARA ESCAPAR DEL PELIGRO!!!</div>
+        <button class="btn-copiar" onclick="copiarTexto('m1', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 2 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m2">/do TAZER TAZER DE ENTRENAMIENTO</div>
+        <button class="btn-copiar" onclick="copiarTexto('m2', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 3 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m3">/flobby Preparando vehículo médico</div>
+        <button class="btn-copiar" onclick="copiarTexto('m3', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 4 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m4">/do Camara de cuerpo encendida</div>
+        <button class="btn-copiar" onclick="copiarTexto('m4', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 5 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m5">/do Encender Sirenas (Llamada de emergencia en curso)</div>
+        <button class="btn-copiar" onclick="copiarTexto('m5', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 6 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m6">/flobby En Ruta a Llamada De Emergencia</div>
+        <button class="btn-copiar" onclick="copiarTexto('m6', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 7 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m7">/flobby En Localización/Escena De Emergencia</div>
+        <button class="btn-copiar" onclick="copiarTexto('m7', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 8 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m8">/me Emergencia médica de Latam ha llegado, mantenga la calma</div>
+        <button class="btn-copiar" onclick="copiarTexto('m8', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 9 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m9">/me Por Favor Despeje la zona persona herida</div>
+        <button class="btn-copiar" onclick="copiarTexto('m9', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 10 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m10">/do Aplicar Botiquín y Hacer Primeros Auxilios en Paciente</div>
+        <button class="btn-copiar" onclick="copiarTexto('m10', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 11 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m11">/do Administrar Medicamentos a pacientes</div>
+        <button class="btn-copiar" onclick="copiarTexto('m11', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 12 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m12">/do Iniciar Acceso a signos vitales de pacientes</div>
+        <button class="btn-copiar" onclick="copiarTexto('m12', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 13 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m13">/flobby (Código verde) Todas las llamadas de emergencia resueltas</div>
+        <button class="btn-copiar" onclick="copiarTexto('m13', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 14 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m14">/me Los Médicos no te ayudarán durante una balacera o en una zona de Peligro/riesgo para el personal médico</div>
+        <button class="btn-copiar" onclick="copiarTexto('m14', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 15 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m15">/me HOLA MI NOMBRE ES (NOMBRE) (RANGO) SERVICIOS MÉDICOS
+DEL ESTADO DE GLENDALE DE LATAM
+</div>
+        <button class="btn-copiar" onclick="copiarTexto('m15', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 16 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m16">/flobby (10-8) En Servicio Laboral</div>
+        <button class="btn-copiar" onclick="copiarTexto('m16', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 17 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m17">/flobby (10-4) Entendido o De Acuerdo</div>
+        <button class="btn-copiar" onclick="copiarTexto('m17', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 18 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m18">/flobby (10-7) Fuera de Servicio</div>
+        <button class="btn-copiar" onclick="copiarTexto('m18', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 19 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m19">/flobby En Camino a localización de entrega medicamentos.</div>
+        <button class="btn-copiar" onclick="copiarTexto('m19', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 20 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m20">/flobby Ignorar lo anunciado o lo siguiente.</div>
+        <button class="btn-copiar" onclick="copiarTexto('m20', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 21 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m21">/flobby ENTRENANDO A NUEVO ENFERMERO ROL/MACROS/SERVICIOS MEDICOS</div>
+        <button class="btn-copiar" onclick="copiarTexto('m21', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 22 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m22">/flobby (Código rojo) Sala de hospital fuera de control</div>
+        <button class="btn-copiar" onclick="copiarTexto('m22', this)">Copiar</button>
+    </div>
+
+    <!-- MACRO 23 -->
+    <div class="macro-card">
+        <div class="macro-text" id="m23">/flobby (Código azul) Se requiere oficial en el hospital persona fuera de Control o no abandona el hospital</div>
+        <button class="btn-copiar" onclick="copiarTexto('m23', this)">Copiar</button>
+    </div>
+
+
+
+    <!-- SCRIPT DE COPIADO TÁCTICO -->
+    <script>
+        function copiarTexto(id, boton) {
+            let texto = document.getElementById(id).innerText;
+            
+            navigator.clipboard.writeText(texto).then(() => {
+                let textoOriginal = boton.innerText;
+                boton.innerText = "¡Copiado!";
+                boton.style.background = "#bd00ff"; /* Cambia a Morado al copiar */
+                boton.style.color = "#ffffff";
+                boton.style.borderColor = "#bd00ff";
+                
+                setTimeout(() => {
+                    boton.innerText = textoOriginal;
+                    boton.style.background = "#25123e";
+                    boton.style.color = "#ff007f";
+                    boton.style.borderColor = "#ff007f";
+                }, 800);
+            }).catch(err => {
+                alert('Error al copiar el comando');
+            });
+        }
+    </script>
+
+</body>
+</html>
